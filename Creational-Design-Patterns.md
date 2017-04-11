@@ -5,4 +5,5 @@
  A Factory Pattern or Factory method states that do not instantiate the object directly; Instead use the Abstract class or interface in order to instantiate the object i.e. It states let the subclass take the responsibility of instantiating an object via Abstract class or Interface.
  ### Advantages of Factory Design Pattern.
  1. It helps in loose coupling; If we use an instantiation via Interfaces or Abstract classes any subclass which implements this interface or extends an Abstract class can use the object. Thus, Testing also does not include application specific guidelines. It can be tested independently.
+
 2. It lets subclass which object it needs in order to complete or implement the functionality.
