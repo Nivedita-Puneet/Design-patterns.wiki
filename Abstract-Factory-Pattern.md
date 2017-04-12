@@ -11,4 +11,3 @@ Use Cases of Abstract Factory Pattern
 2. When we want library of objects not to reveal interfaces.
 
 Sample example for Abstract factory pattern will be checked in.
-
