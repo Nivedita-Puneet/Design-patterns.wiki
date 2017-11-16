@@ -1,0 +1,1 @@
+MVP architecture in android was introduced to help Test Driven Development, presenter is separated by creating new class for Presenter followed by introducing an interface for view, Example: MoviePresenter(MovieView movieView)
